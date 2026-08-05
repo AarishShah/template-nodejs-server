@@ -6,6 +6,7 @@
   "type": "module",
   "scripts": {
     "start": "phase run node app.js",
+    "start:crons": "phase run node src/crons/main.js",
     "dev": "phase run nodemon app.js"
   },
   "dependencies": {
@@ -18,6 +19,7 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.0.1",
     "morgan": "^1.11.0",
+    "node-cron": "^4.6.0",
     "node-vault": "^0.10.9"
   },
   "author": "",
